@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>錄音</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="record.html" class="active">錄音</a>
+    <a href="transcribe.html">轉錄</a>
+  </nav>
+
+  <main>
+    <div class="card recorder">
+      <div class="timer" id="timer">00:00</div>
+      <canvas class="waveform" id="waveform"></canvas>
+      <div class="buttons">
+        <button id="start">開始錄音</button>
+        <button id="stop" class="stop" disabled>停止並儲存</button>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+  </main>
+
+  <script src="js/record.js"></script>
+</body>
+</html>

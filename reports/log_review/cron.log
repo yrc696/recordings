@@ -1,0 +1,508 @@
+INFO:     Started server process [3054074]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on https://0.0.0.0:8002 (Press CTRL+C to quit)
+啟動於 https://0.0.0.0:8002
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63754 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:63754 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:64809 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:64809 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:64809 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:61238 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:61238 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:64809 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:61147 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:61147 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:61147 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63581 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63581 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63581 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:64922 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:64922 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:64922 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57433 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57433 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57433 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:57433 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57433 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:57433 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3054074]
+Terminated
+INFO:     Started server process [3078907]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on https://0.0.0.0:8002 (Press CTRL+C to quit)
+啟動於 https://0.0.0.0:8002
+INFO:     192.168.1.17:61382 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:61382 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:61382 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     Started server process [3080643]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8002): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+啟動於 https://0.0.0.0:8002
+INFO:     Started server process [3081867]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8003 (Press CTRL+C to quit)
+INFO:     192.168.1.17:63197 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     192.168.1.17:63197 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63197 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:53871 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57097 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57097 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57097 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:62553 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:62553 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:62553 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3081867]
+Terminated
+INFO:     192.168.1.17:63632 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63632 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63632 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50525 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50525 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50525 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50525 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.1.17:64053 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:64053 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:64053 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50004 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50004 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50004 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:50004 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.1.17:63835 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63835 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63835 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63835 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.1.17:53704 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:53704 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:53704 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:56224 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:56224 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:56224 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:56224 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.1.10:53984 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     192.168.1.10:53984 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53984 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53984 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53984 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     收到錄音 2026-12-01_15-44-08.webm：大小 11151725 bytes，格式 audio/webm;codecs=opus
+INFO:     192.168.1.10:57500 - "POST /api/recordings HTTP/1.1" 200 OK
+INFO:     192.168.1.10:48596 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:48596 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.10:48596 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.10:48596 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:48634 - "POST /api/transcripts/2026-12-01_15-44-08.wav HTTP/1.1" 200 OK
+INFO:     [2026-12-01_15-44-08.wav] 第 1/5 步：轉檔（可用記憶體 115.3 GB）
+INFO:     [2026-12-01_15-44-08.wav] 第 2/5 步：分人（可用記憶體 115.3 GB）
+[NeMo W 2026-12-01 15:44:38 modelPT:192] If you intend to do training or fine-tuning, please call the ModelPT.setup_training_data() method and provide a valid configuration file to setup the train data loader.
+    Train config : 
+    manifest_filepath: null
+    validate_manifest_paths: false
+    sample_rate: 16000
+    num_spks: 8
+    session_len_sec: 105
+    soft_targets: false
+    batch_size: 42
+    shuffle: true
+    num_workers: 18
+    pin_memory: true
+    use_lhotse: false
+    subsegment_mode: true
+    subsegment_single_chunk_min_len_sec: 45
+    subsegment_two_chunks_rate: 0.5
+    subsegment_two_chunk_min_len_sec: 22
+    subsegment_nspk_bias: 1.5
+    subsegment_start_guard_sec: 0.25
+    subsegment_min_first_spk_sec: 0.5
+    subsegment_splice_silence_sec: 0.1
+    
+[NeMo W 2026-12-01 15:44:38 modelPT:199] If you intend to do validation, please call the ModelPT.setup_validation_data() or ModelPT.setup_multiple_validation_data() method and provide a valid configuration file to setup the validation data loader(s). 
+    Validation config : 
+    manifest_filepath: null
+    sample_rate: 16000
+    num_spks: 8
+    session_len_sec: -1
+    soft_targets: false
+    batch_size: 32
+    shuffle: false
+    num_workers: 18
+    drop_last: false
+    pin_memory: true
+    use_lhotse: false
+    
+[NeMo W 2026-12-01 15:44:38 modelPT:206] Please call the ModelPT.setup_test_data() or ModelPT.setup_multiple_test_data() method and provide a valid configuration file to setup the test data loader(s).
+    Test config : 
+    manifest_filepath: null
+    sample_rate: 16000
+    num_spks: 8
+    session_len_sec: -1
+    soft_targets: false
+    batch_size: 32
+    shuffle: false
+    num_workers: 18
+    drop_last: false
+    pin_memory: true
+    use_lhotse: false
+    
+[NeMo W 2026-12-01 15:44:38 experimental:27] `<class 'nemo.collections.asr.modules.transformer_encoder.TransformerEncoder'>` is experimental and not ready for production yet. Use at your own risk.
+[NeMo I 2026-12-01 15:44:38 save_restore_connector:309] Model SortformerEncLabelModel was successfully restored from /home/poesen/.cache/huggingface/hub/models--nvidia--Nemotron-3-Diarization/snapshots/52a432672732425e4c19765b9fec9b5810e6f4ba/Nemotron-3-Diarization.nemo.
+[NeMo W 2026-12-01 15:44:38 sortformer_modules:241] spkcache_update_period (300) is less than chunk_len (340). The effective update period will be 340.
+[NeMo I 2026-12-01 15:44:38 vad_utils:90] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-12-01 15:44:38 dataloader:1358] The following configuration keys are ignored by Lhotse dataloader: subsegment_nspk_bias,subsegment_splice_silence_sec,subsegment_single_chunk_min_len_sec,subsegment_start_guard_sec,subsegment_min_first_spk_sec,subsegment_mode,validate_manifest_paths,num_spks,subsegment_two_chunks_rate,subsampling_factor,session_len_sec,subsegment_two_chunk_min_len_sec,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/72 [00:00<?, ?it/s][A
+Streaming Steps:   1%|▏         | 1/72 [00:00<01:07,  1.05it/s][A
+Streaming Steps:   8%|▊         | 6/72 [00:01<00:09,  7.23it/s][A
+Streaming Steps:  14%|█▍        | 10/72 [00:01<00:05, 11.84it/s][A
+Streaming Steps:  19%|█▉        | 14/72 [00:01<00:03, 16.15it/s][A
+Streaming Steps:  25%|██▌       | 18/72 [00:01<00:02, 19.93it/s][A
+Streaming Steps:  31%|███       | 22/72 [00:01<00:02, 23.08it/s][A
+Streaming Steps:  36%|███▌      | 26/72 [00:01<00:01, 25.51it/s][A
+Streaming Steps:  42%|████▏     | 30/72 [00:01<00:01, 27.25it/s][A
+Streaming Steps:  47%|████▋     | 34/72 [00:01<00:01, 28.70it/s][A
+Streaming Steps:  53%|█████▎    | 38/72 [00:02<00:01, 29.86it/s][A
+Streaming Steps:  58%|█████▊    | 42/72 [00:02<00:00, 30.72it/s][A
+Streaming Steps:  64%|██████▍   | 46/72 [00:02<00:00, 31.24it/s][A
+Streaming Steps:  69%|██████▉   | 50/72 [00:02<00:00, 31.67it/s][A
+Streaming Steps:  75%|███████▌  | 54/72 [00:02<00:00, 31.98it/s][A
+Streaming Steps:  81%|████████  | 58/72 [00:02<00:00, 32.25it/s][A
+Streaming Steps:  86%|████████▌ | 62/72 [00:02<00:00, 32.38it/s][A
+Streaming Steps:  92%|█████████▏| 66/72 [00:02<00:00, 32.52it/s][A
+Streaming Steps:  97%|█████████▋| 70/72 [00:03<00:00, 32.59it/s][AStreaming Steps: 100%|██████████| 72/72 [00:03<00:00, 23.07it/s]
+
+Post-processing:   0%|          | 0/1 [00:00<?, ?it/s][APost-processing: 100%|██████████| 1/1 [00:00<00:00, 11.29it/s]
+Diarizing: 1it [00:03,  3.82s/it]Diarizing: 1it [00:03,  3.82s/it]
+INFO:     [2026-12-01_15-44-08.wav] 第 3/5 步：語音轉文字（可用記憶體 112.4 GB）
+Loading weights:   0%|          | 0/1259 [00:00<?, ?it/s]Loading weights:  27%|██▋       | 342/1259 [00:00<00:00, 3410.77it/s]Loading weights:  58%|█████▊    | 735/1259 [00:00<00:00, 3711.42it/s]Loading weights:  88%|████████▊ | 1107/1259 [00:00<00:00, 3385.67it/s]Loading weights: 100%|██████████| 1259/1259 [00:00<00:00, 3415.72it/s]
+[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+INFO:     192.168.1.10:48634 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:48634 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.10:48634 - "GET /static/js/record.js HTTP/1.1" 200 OK
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+INFO:     [2026-12-01_15-44-08.wav] 進度 6%（可用記憶體 91.1 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 11%（可用記憶體 68.0 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 17%（可用記憶體 69.4 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 23%（可用記憶體 73.4 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 29%（可用記憶體 73.2 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 34%（可用記憶體 73.0 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 40%（可用記憶體 72.9 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 46%（可用記憶體 73.2 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 51%（可用記憶體 72.9 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 57%（可用記憶體 72.7 GB）
+[transformers] You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+INFO:     [2026-12-01_15-44-08.wav] 進度 63%（可用記憶體 72.7 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 69%（可用記憶體 72.9 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 74%（可用記憶體 72.9 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 80%（可用記憶體 73.3 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 86%（可用記憶體 73.3 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 91%（可用記憶體 73.4 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 97%（可用記憶體 73.0 GB）
+INFO:     [2026-12-01_15-44-08.wav] 進度 100%（可用記憶體 74.5 GB）
+INFO:     [2026-12-01_15-44-08.wav] 第 4/5 步：對齊（可用記憶體 74.6 GB）
+INFO:     [2026-12-01_15-44-08.wav] 第 5/5 步：摘要（可用記憶體 74.6 GB）
+INFO:     [2026-12-01_15-44-08.wav] 完成，共 547 秒
+INFO:     收到錄音 2026-12-01_16-35-55.webm：大小 7707229 bytes，格式 audio/webm;codecs=opus
+INFO:     192.168.1.10:41932 - "POST /api/recordings HTTP/1.1" 200 OK
+INFO:     收到錄音 2026-12-01_16-36-09.webm：大小 158729 bytes，格式 audio/webm;codecs=opus
+INFO:     192.168.1.10:59560 - "POST /api/recordings HTTP/1.1" 200 OK
+INFO:     192.168.1.10:59560 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:59560 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.10:59560 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53942 - "GET /api/recordings/2026-12-01_16-36-09.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:53942 - "POST /api/transcripts/2026-12-01_16-36-09.wav HTTP/1.1" 200 OK
+INFO:     [2026-12-01_16-36-09.wav] 第 1/5 步：轉檔（可用記憶體 76.1 GB）
+INFO:     [2026-12-01_16-36-09.wav] 第 2/5 步：分人（可用記憶體 76.1 GB）
+[NeMo I 2026-12-01 16:36:22 vad_utils:90] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-12-01 16:36:22 dataloader:1358] The following configuration keys are ignored by Lhotse dataloader: subsegment_nspk_bias,subsegment_splice_silence_sec,subsegment_single_chunk_min_len_sec,subsegment_start_guard_sec,subsegment_min_first_spk_sec,subsegment_mode,validate_manifest_paths,num_spks,subsegment_two_chunks_rate,subsampling_factor,session_len_sec,subsegment_two_chunk_min_len_sec,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/1 [00:00<?, ?it/s][AINFO:     192.168.1.10:53942 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53942 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.10:53942 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+
+Streaming Steps: 100%|██████████| 1/1 [00:17<00:00, 17.92s/it][AStreaming Steps: 100%|██████████| 1/1 [00:17<00:00, 17.92s/it]
+
+Post-processing:   0%|          | 0/1 [00:00<?, ?it/s][APost-processing: 100%|██████████| 1/1 [00:00<00:00, 53.97it/s]
+Diarizing: 1it [00:18, 18.52s/it]Diarizing: 1it [00:18, 18.52s/it]
+INFO:     [2026-12-01_16-36-09.wav] 第 3/5 步：語音轉文字（可用記憶體 103.7 GB）
+INFO:     [2026-12-01_16-36-09.wav] 進度 100%（可用記憶體 97.6 GB）
+INFO:     [2026-12-01_16-36-09.wav] 第 4/5 步：對齊（可用記憶體 97.7 GB）
+INFO:     [2026-12-01_16-36-09.wav] 第 5/5 步：摘要（可用記憶體 97.7 GB）
+INFO:     [2026-12-01_16-36-09.wav] 完成，共 50 秒
+INFO:     192.168.1.10:53034 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     192.168.1.10:53034 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53034 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53034 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53034 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53034 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.10:53034 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.10:53120 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_15-44-08.wav] 第 1/1 步：摘要（可用記憶體 88.0 GB）
+INFO:     192.168.1.10:57580 - "POST /api/transcripts/2026-12-01_15-44-08.wav/summary HTTP/1.1" 200 OK
+INFO:     192.168.1.10:57580 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:50752 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_15-44-08.wav] 完成，共 35 秒
+INFO:     192.168.1.10:54396 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:52884 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_16-35-55.wav] 第 1/5 步：轉檔（可用記憶體 87.9 GB）
+INFO:     192.168.1.10:52878 - "POST /api/transcripts/2026-12-01_16-35-55.wav HTTP/1.1" 200 OK
+INFO:     [2026-12-01_16-35-55.wav] 第 2/5 步：分人（可用記憶體 87.9 GB）
+[NeMo I 2026-12-01 16:45:23 vad_utils:90] No postprocessing YAML file has been provided. Default postprocessing configurations will be applied.
+[NeMo W 2026-12-01 16:45:23 dataloader:1358] The following configuration keys are ignored by Lhotse dataloader: subsegment_nspk_bias,subsegment_splice_silence_sec,subsegment_single_chunk_min_len_sec,subsegment_start_guard_sec,subsegment_min_first_spk_sec,subsegment_mode,validate_manifest_paths,num_spks,subsegment_two_chunks_rate,subsampling_factor,session_len_sec,subsegment_two_chunk_min_len_sec,soft_label_thres
+Diarizing: 0it [00:00, ?it/s]
+Streaming Steps:   0%|          | 0/68 [00:00<?, ?it/s][A
+Streaming Steps:   1%|▏         | 1/68 [00:02<02:58,  2.66s/it][A
+Streaming Steps:   7%|▋         | 5/68 [00:02<00:26,  2.39it/s][A
+Streaming Steps:  13%|█▎        | 9/68 [00:02<00:12,  4.86it/s][A
+Streaming Steps:  19%|█▉        | 13/68 [00:03<00:07,  7.76it/s][A
+Streaming Steps:  25%|██▌       | 17/68 [00:03<00:04, 10.99it/s][A
+Streaming Steps:  31%|███       | 21/68 [00:03<00:03, 14.35it/s][A
+Streaming Steps:  37%|███▋      | 25/68 [00:03<00:02, 17.68it/s][A
+Streaming Steps:  43%|████▎     | 29/68 [00:03<00:01, 20.72it/s][A
+Streaming Steps:  49%|████▊     | 33/68 [00:03<00:01, 23.38it/s][A
+Streaming Steps:  54%|█████▍    | 37/68 [00:03<00:01, 25.65it/s][AINFO:     192.168.1.10:52878 - "GET /api/recordings/2026-12-01_16-36-09.wav HTTP/1.1" 206 Partial Content
+
+Streaming Steps:  60%|██████    | 41/68 [00:03<00:00, 27.45it/s][A
+Streaming Steps:  66%|██████▌   | 45/68 [00:03<00:00, 28.85it/s][A
+Streaming Steps:  72%|███████▏  | 49/68 [00:04<00:00, 29.90it/s][A
+Streaming Steps:  78%|███████▊  | 53/68 [00:04<00:00, 30.64it/s][A
+Streaming Steps:  84%|████████▍ | 57/68 [00:04<00:00, 31.21it/s][A
+Streaming Steps:  90%|████████▉ | 61/68 [00:04<00:00, 31.62it/s][A
+Streaming Steps:  96%|█████████▌| 65/68 [00:04<00:00, 31.79it/s][AStreaming Steps: 100%|██████████| 68/68 [00:04<00:00, 14.41it/s]
+
+Post-processing:   0%|          | 0/1 [00:00<?, ?it/s][APost-processing: 100%|██████████| 1/1 [00:00<00:00, 14.93it/s]
+Diarizing: 1it [00:05,  5.08s/it]Diarizing: 1it [00:05,  5.09s/it]
+INFO:     [2026-12-01_16-35-55.wav] 第 3/5 步：語音轉文字（可用記憶體 93.8 GB）
+INFO:     已刪除 2026-12-01_16-36-09.wav（含逐字稿與摘要）
+INFO:     192.168.1.10:52878 - "DELETE /api/recordings/2026-12-01_16-36-09.wav HTTP/1.1" 200 OK
+INFO:     192.168.1.10:52878 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     收到錄音 2026-12-01_16-46-09.webm：大小 756482 bytes，格式 audio/webm;codecs=opus
+INFO:     192.168.1.10:59770 - "POST /api/recordings HTTP/1.1" 200 OK
+INFO:     192.168.1.10:59770 - "GET /static/transcribe.html?file=2026-12-01_16-46-09.wav HTTP/1.1" 200 OK
+INFO:     192.168.1.10:59770 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.10:59770 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.10:59770 - "GET /api/recordings/2026-12-01_16-46-09.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_16-35-55.wav] 進度 7%（可用記憶體 77.9 GB）
+INFO:     已刪除 2026-12-01_16-46-09.wav（含逐字稿與摘要）
+INFO:     192.168.1.10:50998 - "DELETE /api/recordings/2026-12-01_16-46-09.wav HTTP/1.1" 200 OK
+INFO:     192.168.1.10:51002 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:50998 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_16-35-55.wav] 進度 15%（可用記憶體 76.8 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 22%（可用記憶體 77.3 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 30%（可用記憶體 76.9 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 37%（可用記憶體 76.8 GB）
+INFO:     192.168.1.10:34476 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_16-35-55.wav] 進度 44%（可用記憶體 76.4 GB）
+INFO:     已刪除 REC Key Meeting - Engineering Public Stream.webm（含逐字稿與摘要）
+INFO:     192.168.1.10:34470 - "DELETE /api/recordings/REC%20Key%20Meeting%20-%20Engineering%20Public%20Stream.webm HTTP/1.1" 200 OK
+[transformers] Whisper did not predict an ending timestamp, which can happen if audio is cut off in the middle of a word. Also make sure WhisperTimeStampLogitsProcessor was used during generation.
+INFO:     [2026-12-01_16-35-55.wav] 進度 52%（可用記憶體 67.4 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 59%（可用記憶體 68.4 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 67%（可用記憶體 68.7 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 74%（可用記憶體 68.4 GB）
+INFO:     192.168.1.10:51776 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:46262 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:46256 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:46312 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:46310 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:46350 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:46354 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:57948 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_16-35-55.wav] 進度 81%（可用記憶體 68.5 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 89%（可用記憶體 68.8 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 96%（可用記憶體 68.8 GB）
+INFO:     [2026-12-01_16-35-55.wav] 進度 100%（可用記憶體 72.0 GB）
+INFO:     [2026-12-01_16-35-55.wav] 第 4/5 步：對齊（可用記憶體 72.1 GB）
+INFO:     [2026-12-01_16-35-55.wav] 第 5/5 步：摘要（可用記憶體 72.1 GB）
+INFO:     192.168.1.10:55536 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     [2026-12-01_16-35-55.wav] 完成，共 325 秒
+INFO:     192.168.1.10:49184 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:59132 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:52427 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:52427 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:52427 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:64800 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:51764 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.10:38210 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.10:38210 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.10:38210 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:49470 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:49470 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:49470 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:59965 - "GET /api/recordings/2026-11-30_14-50-39.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:59596 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:63441 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     Started server process [3565469]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8002): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+啟動於 https://0.0.0.0:8002
+INFO:     192.168.1.17:57878 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57878 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57878 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57878 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.1.17:60093 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:60093 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:60093 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:60093 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:60093 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:60093 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:60093 - "GET /api/recordings/2026-12-01_16-35-55.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:50477 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:55165 - "GET /api/recordings/2026-11-30_14-50-39.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:60839 - "GET /api/recordings/2026-12-01_15-44-08.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:52612 - "GET /api/recordings/2026-11-30_14-50-39.wav HTTP/1.1" 206 Partial Content
+INFO:     192.168.1.17:58535 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:58535 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:58535 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57906 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:57906 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:57906 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63645 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63645 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63645 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:63645 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.1.17:54135 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:54135 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:54135 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:54135 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     Started server process [1454]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8002): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+啟動於 https://0.0.0.0:8002
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [3078907]
+INFO:     Started server process [635992]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on https://0.0.0.0:8002 (Press CTRL+C to quit)
+啟動於 https://0.0.0.0:8002
+INFO:     192.168.1.17:58738 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:58738 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     192.168.1.17:58738 - "GET /static/js/record.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:58738 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.1.17:58853 - "GET /static/transcribe.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:58853 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:58853 - "GET /static/js/transcribe.js HTTP/1.1" 200 OK
+INFO:     192.168.1.17:54054 - "GET /static/record.html HTTP/1.1" 200 OK
+INFO:     192.168.1.17:54054 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.1.17:54054 - "GET /static/js/record.js HTTP/1.1" 304 Not Modified
+INFO:     Started server process [1266705]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8002): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+啟動於 https://0.0.0.0:8002
+INFO:     Started server process [1887004]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8002): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+啟動於 https://0.0.0.0:8002
+INFO:     Started server process [2506438]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8002): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+啟動於 https://0.0.0.0:8002
+INFO:     Started server process [3137233]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8002): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+啟動於 https://0.0.0.0:8002

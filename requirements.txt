@@ -1,0 +1,14 @@
+# 網頁伺服器
+fastapi
+uvicorn
+python-multipart
+requests  # 呼叫 Ollama gateway 做摘要
+
+# 分人：Nemotron 3 Diarization 需要 GitHub main 版（PyPI 的 3.0.0 不支援 RoPE）
+nemo_toolkit[asr] @ git+https://github.com/NVIDIA/NeMo.git
+
+# ASR：二選一，對應 config.ASR_BACKEND
+transformers
+# faster-whisper  # Spark（ARM）上抓不到 CUDA，不用
+
+# 另外需要系統套件 ffmpeg：apt install ffmpeg

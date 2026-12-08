@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>轉錄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="record.html">錄音</a>
+    <a href="transcribe.html" class="active">轉錄</a>
+  </nav>
+
+  <main class="layout">
+    <!-- 左：音檔清單 -->
+    <section class="card">
+      <div class="list-header">
+        <span id="list-title"></span>
+        <button id="toggle-all" class="link"></button>
+      </div>
+      <ul class="file-list" id="file-list"></ul>
+      <p class="muted" id="empty" hidden></p>
+    </section>
+
+    <!-- 右：選取的音檔與轉錄結果 -->
+    <section class="card">
+      <p class="muted" id="placeholder">請從左邊選一個音檔</p>
+      <div id="detail" hidden>
+        <div class="detail-header">
+          <h2 id="title"></h2>
+        </div>
+        <div class="controls">
+          <label>語言
+            <select id="language"></select>
+          </label>
+          <label>摘要模型
+            <select id="model"></select>
+          </label>
+          <button id="run">開始分人轉文字</button>
+          <button id="resummarize" class="secondary" hidden>只重新摘要</button>
+        </div>
+        <details class="prompt-editor">
+          <summary>摘要 Prompt（僅套用於這次，不會改變預設）</summary>
+          <label>系統 Prompt
+            <textarea id="system-prompt" rows="9" spellcheck="false">你是會議紀錄助理，根據逐字稿整理出結論。
+規則：
+- 每一項只寫一個結論，用一句完整的繁體中文句子。
+- 只根據逐字稿內容，不要推測或補充逐字稿沒有的資訊。
+- 每行一項，行首用「- 」開頭。
+- 結論後面用「｜」接上提出或決定這個結論的說話者代號（例如 speaker_0），多人用逗號分隔。
+- 不要輸出標題、說明或其他文字。
+- 沒有任何結論時只輸出「無」。
+格式範例：
+- 預算在下週五前定案。｜speaker_0
+- 新功能延到下一季再上線。｜speaker_1, speaker_2</textarea>
+          </label>
+          <button id="reset-prompts" class="secondary" type="button">還原預設 Prompt</button>
+        </details>
+        <audio id="player" controls></audio>
+        <p id="job-status" class="muted"></p>
+        <div id="progress" class="progress" hidden>
+          <!-- 整體：全部步驟 -->
+          <div class="progress-label" id="progress-label"></div>
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          <!-- 目前這一步（只有能算百分比的步驟才顯示長條） -->
+          <div class="progress-label" id="step-label"></div>
+          <div class="progress-track" id="step-track"><div class="progress-fill step" id="step-fill"></div></div>
+        </div>
+
+        <h3 id="summary-title" hidden>結論</h3>
+        <p id="summary-error" class="error" hidden></p>
+        <table id="summary" class="summary" hidden>
+          <thead><tr><th>#</th><th>結論</th><th>相關說話者</th></tr></thead>
+          <tbody></tbody>
+        </table>
+
+        <h3 id="result-title" hidden>逐字稿</h3>
+        <div id="result"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/transcribe.js"></script>
+</body>
+</html>
